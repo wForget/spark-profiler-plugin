@@ -16,8 +16,8 @@ license and notices are retained in [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Build
 
-Build with JDK 17 and Maven 3.6.3 or newer. Both profiles use async-profiler
-loader 4.5-13. Select the profile for your cluster and History Server.
+Use Maven 3.6.3 or newer. Build the Spark 3.5 profile with JDK 8 or JDK 17,
+and the Spark 4.2 profile with JDK 17. Both use async-profiler loader 4.5-13.
 
 | Spark | Scala | Java runtime | Build command | Plugin JAR in `target/` |
 | --- | --- | --- | --- | --- |

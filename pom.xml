@@ -96,8 +96,6 @@
       <id>spark-3.5</id>
       <properties>
         <java.version>8</java.version>
-        <!-- The test fixture uses the build JDK's Flight Recorder API. -->
-        <maven.compiler.testRelease>17</maven.compiler.testRelease>
         <jetty.groupId>org.eclipse.jetty</jetty.groupId>
         <jetty.artifactId>jetty-servlet</jetty.artifactId>
         <jetty.version>9.4.58.v20250814</jetty.version>
@@ -188,7 +186,7 @@
             <configuration>
               <rules>
                 <requireJavaVersion>
-                  <version>[17,)</version>
+                  <version>[${java.version},)</version>
                 </requireJavaVersion>
                 <requireMavenVersion>
                   <version>[3.6.3,)</version>
